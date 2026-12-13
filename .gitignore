@@ -1,0 +1,8 @@
+# Privates Unterprojekt (nicht fuer die oeffentliche Webseite)
+knx-web/
+
+# Betriebssystem- und Editor-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
