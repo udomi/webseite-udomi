@@ -125,6 +125,7 @@ nav.scrolled {
 .brand {
     font-size: 4.4rem;
     font-weight: 800;
+    line-height: 1;
     color: #002d72; /* Dark Blue text */
     cursor: pointer;
     display: flex;
@@ -199,7 +200,7 @@ nav.scrolled {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 0 5%;
+    padding: 8.5rem 5% 3rem;
     position: relative;
 }
 
@@ -237,6 +238,7 @@ nav.scrolled {
     padding: 6rem 5%;
     max-width: 1200px;
     margin: 0 auto;
+    scroll-margin-top: 5rem;
 }
 
 .video-grid {
@@ -414,15 +416,31 @@ footer {
 
 /* Responsive */
 @media (max-width: 768px) {
+    nav,
+    nav.scrolled {
+        padding: 0.9rem 5%;
+        background: var(--glass-bg);
+        border-bottom: 1px solid var(--glass-border);
+    }
+
     .brand {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
     
     .brand-dot {
-        width: 28px;
-        height: 28px;
+        width: 24px;
+        height: 24px;
         margin-left: 4px;
         margin-top: 2px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 6.5rem 5% 3rem;
+    }
+
+    h1 {
+        font-size: clamp(2rem, 8vw, 2.5rem);
     }
 
     .menu-toggle {
@@ -466,7 +484,7 @@ footer {
     }
 
     .page-container {
-        margin: 6rem 1rem 2rem;
+        margin: 6.5rem 1rem 2rem;
         padding: 1.5rem;
     }
     
